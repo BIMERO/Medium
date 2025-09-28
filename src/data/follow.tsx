@@ -1,7 +1,7 @@
 const whoToFollow = [
   {
     id: 1,
-    profile: "/src/assets/follow1.jpg",
+    profile: "/assets/follow1.jpg",
     name: "Dr. Derek Austin 🥳",
     isProfile: true,
     desc: "AI Context Engineer · I teach LLMs to think · Full...",
@@ -9,7 +9,7 @@ const whoToFollow = [
 
   {
     id: 2,
-    profile: "/src/assets/follow2.png",
+    profile: "/assets/follow2.png",
     name: "ITNEXT",
     type: "Publication",
     isProfile: false,
@@ -18,7 +18,7 @@ const whoToFollow = [
 
   {
     id: 3,
-    profile: "/src/assets/follow3.jpg",
+    profile: "/assets/follow3.jpg",
     name: "Oliver Foster",
     isProfile: true,
     desc: "Primarily proficient in the Java programming...",

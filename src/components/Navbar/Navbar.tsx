@@ -35,7 +35,7 @@ const Navbar = () => {
       <NavbarContainer>
         <NavbarMenu>
           <FiMenu size={20} color="#bababa" />
-          <NavbarLogo src="/src/assets/logo.png" alt="logo" />
+          <NavbarLogo src="/assets/logo.png" alt="logo" />
           <NavbarSearch>
             <CiSearch size={20} color="#bababa" />
             <NavbarSearchInput type="text" placeholder="Search" />
@@ -53,7 +53,7 @@ const Navbar = () => {
           ) : (
             <PiBellThin size={20} color="#bababa" />
           )}
-          <NavbarProfileImg src="/src/assets/profile-img.jpg" alt="profile" />
+          <NavbarProfileImg src="/assets/profile-img.jpg" alt="profile" />
         </NavbarMenu>
       </NavbarContainer>
     </section>

@@ -1,7 +1,7 @@
 const staffPickPosts = [
   {
     id: 1,
-    logo: "/src/assets/staffPick1.jpg",
+    logo: "/assets/staffPick1.jpg",
     isProfile: false,
     company: "The Medium Handbook",
     writer: "Zulie @ Medium",
@@ -13,7 +13,7 @@ const staffPickPosts = [
 
   {
     id: 2,
-    logo: "/src/assets/staffPick2.png",
+    logo: "/assets/staffPick2.png",
     isProfile: true,
     writer: "Jud Brewer MD PhD",
     isStar: true,
@@ -26,7 +26,7 @@ const staffPickPosts = [
 
   {
     id: 3,
-    logo: "/src/assets/staffPick3.jpg",
+    logo: "/assets/staffPick3.jpg",
     isProfile: true,
     writer: "Linh Nguyen",
     isStar: false,
